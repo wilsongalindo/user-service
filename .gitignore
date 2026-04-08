@@ -1,33 +1,50 @@
-HELP.md
+# ========================
+# BUILD
+# ========================
 target/
+build/
+out/
+
+# ========================
+# MAVEN
+# ========================
 .mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
 
-### STS ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
+# ========================
+# LOGS
+# ========================
+*.log
 
-### IntelliJ IDEA ###
-.idea
-*.iws
+# ========================
+# OS FILES
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# IDEs
+# ========================
+.idea/
 *.iml
 *.ipr
+*.iws
 
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
-
-### VS Code ###
 .vscode/
+
+# ========================
+# SPRING / TEMP
+# ========================
+*.tmp
+*.swp
+*.bak
+
+# ========================
+# TEST OUTPUT
+# ========================
+test-output/
+reports/
+
+# ========================
+# ENV FILES (SI LOS USAS)
+# ========================
+.env
